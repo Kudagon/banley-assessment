@@ -1,3 +1,5 @@
+
+
 export const appSchemas = {
   restaurants:
     "++id, name, tipPercentage, currency, city, state, createdAt, updatedAt",
